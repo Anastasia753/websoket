@@ -1,0 +1,19 @@
+<!DOCTYPE HTML>
+<html>
+ <head>
+  <title>test</title>
+ </head>
+ <body>
+
+</body>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+	const ws = new WebSocket('ws://localhost:8080/?client=123456')
+	
+	ws.onmessage = (e) => {
+		console.log(e)
+	}
+})
+</script>
+</html>
